@@ -1,0 +1,4 @@
+node_modules/
+manifestations.json
+.DS_Store
+*.log
